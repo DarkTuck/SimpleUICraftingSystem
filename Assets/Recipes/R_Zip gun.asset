@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f411e8cd222404984424a05b29e2b05, type: 3}
+  m_Name: R_Zip gun
+  m_EditorClassIdentifier: Assembly-CSharp::Recipe
+  ingredients:
+  - {fileID: 11400000, guid: 428a40b87c7343607a1835588f93f72a, type: 2}
+  - {fileID: 11400000, guid: ee87cdce7ca2f330abf39af794a0f7b6, type: 2}
+  outputItem: {fileID: 8279632573941245156, guid: bfd26ed3418679403bd14a4b64719473, type: 3}
